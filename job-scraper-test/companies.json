@@ -57,7 +57,7 @@
     "stack_india_jobs_at_bootstrap": 12,
     "verified": "2026-10-14",
     "first_scanned": "2026-10-14",
-    "kept_jobs_total": 4
+    "kept_jobs_total": 6
   },
   {
     "name": "Zeta Global",
@@ -533,12 +533,13 @@
     "ats": "greenhouse",
     "board_slug": "coursera",
     "discovered_via": "candidate list (India-hiring companies), slug verified via API",
-    "active": true,
+    "active": false,
     "india_jobs_at_bootstrap": 7,
     "stack_india_jobs_at_bootstrap": 2,
     "verified": "2026-10-14",
     "first_scanned": "2026-10-14",
-    "kept_jobs_total": 2
+    "kept_jobs_total": 2,
+    "inactive_since": "2026-12-23"
   },
   {
     "name": "Get Well Network",
