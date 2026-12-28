@@ -1,23 +1,24 @@
 # Latest run
 
-- Finished: 2026-12-27T20:14:30Z (UTC)
-- Run: evening
-- Windows (h): linkedin 24, wellfound 24, ats 24, freehire 24
-- raw rows 5851 → deduped 3572 → kept 333 (excluded 3239) → **new 18** (already seen 315)
+- Finished: 2026-12-28T14:42:09Z (UTC)
+- Run: morning
+- Windows (h): linkedin 24, naukri 51, wellfound 24, ats 24, freehire 24
+- raw rows 5743 → deduped 3578 → kept 331 (excluded 3247) → **new 37** (already seen 294)
 - Failed sources (fail the run): none
-- Failed best-effort sources (logged only): none
+- Failed best-effort sources (logged only): naukri
 
 | source | queries | ok | empty | blocked | captcha | timeout | error | rows | 429s | browser_retries | runtime_min | total_run_min | process_exit | success | kept | new |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| linkedin | 22 | 22 | 0 | 0 | 0 | 0 | 0 | 545 | 1 | 0 | 20.1 | 31.3 | 0 | True | 31 | 7 |
-| wellfound | 100 | 85 | 5 | 0 | 0 | 0 | 0 | 2489 | 0 | 0 | 17.9 | 17.9 | 0 | True | 65 | 1 |
-| ats | 118 | 101 | 17 | 0 | 0 | 0 | 0 | 1793 | 0 | 0 | 0.2 | 2.3 | 0 | True | 8 | 0 |
-| freehire | 20 | 14 | 6 | 0 | 0 | 0 | 0 | 1024 | 0 | 0 | 0.8 | 0.8 | 0 | True | 233 | 11 |
+| linkedin | 22 | 22 | 0 | 0 | 0 | 0 | 0 | 544 | 1 | 0 | 20.6 | 32.8 | 0 | True | 50 | 20 |
+| naukri | 66 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0.0 | 0.7 | 0 | False | 0 | 0 |
+| wellfound | 100 | 85 | 5 | 0 | 0 | 0 | 0 | 2474 | 0 | 0 | 18.0 | 18.0 | 0 | True | 64 | 0 |
+| ats | 118 | 101 | 17 | 0 | 0 | 0 | 0 | 1791 | 0 | 0 | 1.0 | 2.9 | 0 | True | 7 | 0 |
+| freehire | 20 | 13 | 7 | 0 | 0 | 0 | 0 | 934 | 0 | 0 | 0.8 | 0.9 | 0 | True | 213 | 19 |
 
 ATS boards scanned:
 
 | ats | companies | with_india_jobs | india_jobs | errors |
 |---|---|---|---|---|
-| ashby | 35 | 26 | 245 | 0 |
-| greenhouse | 63 | 57 | 992 | 0 |
-| lever | 20 | 18 | 556 | 0 |
+| ashby | 35 | 26 | 246 | 0 |
+| greenhouse | 63 | 57 | 983 | 0 |
+| lever | 20 | 18 | 562 | 0 |
